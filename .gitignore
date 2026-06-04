@@ -1,0 +1,21 @@
+# Data files — too large for GitHub
+data/
+*.pkl
+*.npy
+*.csv.gz
+
+# Large result CSVs (keep small ones)
+results/test_predictions_all_models.csv
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Model checkpoints — too large
+models/
+*.pt
